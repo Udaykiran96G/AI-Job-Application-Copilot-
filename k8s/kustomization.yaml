@@ -1,0 +1,19 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+
+namespace: job-copilot
+
+resources:
+  - namespace.yaml
+  - configmap.yaml
+  - secret.yaml
+  - qdrant-pvc.yaml
+  - qdrant-deployment.yaml
+  - qdrant-service.yaml
+  - backend-deployment.yaml
+  - backend-service.yaml
+  - frontend-deployment.yaml
+  - frontend-service.yaml
+  - hpa-backend.yaml
+  - hpa-frontend.yaml
+  - ingress.yaml

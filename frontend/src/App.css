@@ -1,0 +1,64 @@
+/* ═══════════════════════════════════════════════════════
+   App Shell — Nav + Main + Footer
+   ═══════════════════════════════════════════════════════ */
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ── Navigation ────────────────────────────────────── */
+.app-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  height: 60px;
+  padding: 0 var(--space-6);
+  background: rgba(10, 14, 26, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.app-nav__logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  color: var(--text-primary);
+  font-weight: 700;
+  font-size: var(--font-lg);
+  transition: opacity var(--transition-fast);
+}
+
+.app-nav__logo:hover {
+  opacity: 0.85;
+}
+
+.app-nav__icon {
+  font-size: var(--font-xl);
+}
+
+.app-nav__name {
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Main ──────────────────────────────────────────── */
+.app-main {
+  flex: 1;
+}
+
+/* ── Footer ────────────────────────────────────────── */
+.app-footer {
+  padding: var(--space-8) var(--space-6);
+  text-align: center;
+  font-size: var(--font-xs);
+  color: var(--text-muted);
+  border-top: 1px solid var(--glass-border);
+}

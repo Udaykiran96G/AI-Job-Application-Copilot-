@@ -1,0 +1,27 @@
+{
+  "name": "ai-job-copilot-backend",
+  "version": "1.0.0",
+  "description": "Backend API for AI Job Application Copilot — RAG pipeline with Gemini + Qdrant",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "find src -name '*.js' -exec node --check {} +"
+  },
+  "dependencies": {
+    "@google/genai": "0.14.0",
+    "@qdrant/js-client-rest": "1.13.0",
+    "cors": "2.8.5",
+    "dotenv": "16.4.7",
+    "express": "4.21.2",
+    "mammoth": "1.9.0",
+    "multer": "1.4.5-lts.2",
+    "pdf-parse": "1.1.1",
+    "uuid": "11.1.0",
+    "zod": "3.24.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
